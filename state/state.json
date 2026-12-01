@@ -1,1 +1,15 @@
-{"posts": [], "bandit": {"alpha": {}, "beta": {}}}
+{
+  "posts": [
+    {
+      "event_id": "pr:solana-foundation/surfpool#919",
+      "format": "why_it_matters",
+      "text": "fix(mcp): reject overflowing token balance amounts (surfpool)\n\nWhy it matters: - Reject token amounts that overflow supported u64 base-unit scaling.",
+      "url": "https://github.com/solana-foundation/surfpool/pull/919",
+      "date": "2026-11-25"
+    }
+  ],
+  "bandit": {
+    "alpha": {},
+    "beta": {}
+  }
+}
