@@ -6,6 +6,13 @@
       "text": "fix(mcp): reject overflowing token balance amounts (surfpool)\n\nWhy it matters: - Reject token amounts that overflow supported u64 base-unit scaling.",
       "url": "https://github.com/solana-foundation/surfpool/pull/919",
       "date": "2026-11-25"
+    },
+    {
+      "event_id": "repo:aryanputta/shipagent",
+      "format": "lesson",
+      "text": "New project: shipagent. Agent that turns real GitHub work (merged PRs, benchmarks) into daily build-in-public posts, and learns which formats get engagement.",
+      "url": "https://github.com/aryanputta/shipagent",
+      "date": "2026-11-30"
     }
   ],
   "bandit": {
