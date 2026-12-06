@@ -13,6 +13,13 @@
       "text": "New project: shipagent. Agent that turns real GitHub work (merged PRs, benchmarks) into daily build-in-public posts, and learns which formats get engagement.",
       "url": "https://github.com/aryanputta/shipagent",
       "date": "2026-11-30"
+    },
+    {
+      "event_id": "repo:aryanputta/ds210-final-project",
+      "format": "lesson",
+      "text": "New project: ds210-final-project. Auditing AI benchmark data for system comparisons: verified MLPerf v5.1 SQL and machine learning coursework.",
+      "url": "https://github.com/aryanputta/ds210-final-project",
+      "date": "2026-11-26"
     }
   ],
   "bandit": {
