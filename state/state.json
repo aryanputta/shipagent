@@ -20,6 +20,13 @@
       "text": "New project: ds210-final-project. Auditing AI benchmark data for system comparisons: verified MLPerf v5.1 SQL and machine learning coursework.",
       "url": "https://github.com/aryanputta/ds210-final-project",
       "date": "2026-11-26"
+    },
+    {
+      "event_id": "pr:solana-foundation/surfpool#920",
+      "format": "question",
+      "text": "Merged into solana-foundation/surfpool: fix(mcp): stop Surfnet port scan on overflow\n\n- Stop Surfnet port scanning when the next RPC/WebSocket port pair cannot fit in u16.\n\nHow would you have tested this?",
+      "url": "https://github.com/solana-foundation/surfpool/pull/920",
+      "date": "2026-12-08"
     }
   ],
   "bandit": {
