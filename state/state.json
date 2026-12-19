@@ -34,6 +34,13 @@
       "text": "Merged into gprMax/gprMax: Keep A-scan plots separate for receivers with the same name\n\nPlot two HDF5 outputs in one Python session with mpl_plot and the same receiver path and name.\n\nHow would you have tested this?",
       "url": "https://github.com/gprMax/gprMax/pull/1087",
       "date": "2026-12-15"
+    },
+    {
+      "event_id": "repo:aryanputta/agent-tool-search",
+      "format": "why_it_matters",
+      "text": "agent-tool-search (agent-tool-search)\n\nWhy it matters: Sub-millisecond Rust BM25F + hybrid tool-search engine for 5,000+ agent tools",
+      "url": "https://github.com/aryanputta/agent-tool-search",
+      "date": "2026-12-18"
     }
   ],
   "bandit": {
