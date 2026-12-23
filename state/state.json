@@ -41,6 +41,13 @@
       "text": "agent-tool-search (agent-tool-search)\n\nWhy it matters: Sub-millisecond Rust BM25F + hybrid tool-search engine for 5,000+ agent tools",
       "url": "https://github.com/aryanputta/agent-tool-search",
       "date": "2026-12-18"
+    },
+    {
+      "event_id": "repo:aryanputta/tile-layout-compiler",
+      "format": "lesson",
+      "text": "New project: tile-layout-compiler.",
+      "url": "https://github.com/aryanputta/tile-layout-compiler",
+      "date": "2026-12-23"
     }
   ],
   "bandit": {
