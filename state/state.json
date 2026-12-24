@@ -48,6 +48,13 @@
       "text": "New project: tile-layout-compiler.",
       "url": "https://github.com/aryanputta/tile-layout-compiler",
       "date": "2026-12-23"
+    },
+    {
+      "event_id": "repo:aryanputta/megakernel-runtime",
+      "format": "question",
+      "text": "New project: megakernel-runtime. \n\nWhat would you measure next?",
+      "url": "https://github.com/aryanputta/megakernel-runtime",
+      "date": "2026-12-23"
     }
   ],
   "bandit": {
