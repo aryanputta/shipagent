@@ -55,6 +55,13 @@
       "text": "New project: megakernel-runtime. \n\nWhat would you measure next?",
       "url": "https://github.com/aryanputta/megakernel-runtime",
       "date": "2026-12-23"
+    },
+    {
+      "event_id": "repo:aryanputta/fp4-decode-engine",
+      "format": "shipped",
+      "text": "New project: fp4-decode-engine.",
+      "url": "https://github.com/aryanputta/fp4-decode-engine",
+      "date": "2026-12-23"
     }
   ],
   "bandit": {
