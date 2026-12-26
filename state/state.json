@@ -62,6 +62,13 @@
       "text": "New project: fp4-decode-engine.",
       "url": "https://github.com/aryanputta/fp4-decode-engine",
       "date": "2026-12-23"
+    },
+    {
+      "event_id": "repo:aryanputta/cutile-fuzz",
+      "format": "why_it_matters",
+      "text": "cutile-fuzz (cutile-fuzz)",
+      "url": "https://github.com/aryanputta/cutile-fuzz",
+      "date": "2026-12-23"
     }
   ],
   "bandit": {
