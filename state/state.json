@@ -69,6 +69,13 @@
       "text": "cutile-fuzz (cutile-fuzz)",
       "url": "https://github.com/aryanputta/cutile-fuzz",
       "date": "2026-12-23"
+    },
+    {
+      "event_id": "repo:aryanputta/hadaqjl-kv-explorer",
+      "format": "lesson",
+      "text": "New project: hadaqjl-kv-explorer. Interactive proof explorer for hadaqjl-kv (warp-shuffle RHT + Lloyd-Max + 1-bit QJL KV cache)",
+      "url": "https://github.com/aryanputta/hadaqjl-kv-explorer",
+      "date": "2026-12-24"
     }
   ],
   "bandit": {
